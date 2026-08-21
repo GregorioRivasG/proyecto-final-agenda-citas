@@ -6,7 +6,7 @@
 **Proyecto:** Administración de una base de datos PostgreSQL — Caso: Agenda de citas
 **Materia:** Administración de Bases de Datos
 **Integrante:** 
-_Rosales Garcia Matías Manuel_
+_Rosales Garcia Matías Manuel, _
 _Rivas García Gregorio_
 
 ## 2. Descripción breve del caso y objetivo de la base de datos
