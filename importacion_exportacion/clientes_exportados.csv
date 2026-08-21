@@ -1,0 +1,13 @@
+id,nombre,apellido,telefono,email,fecha_registro,activo
+1,María,González,555-1234,maria.gonzalez@gmail.com,2024-01-15,t
+2,Juan,Pérez,555-2345,juan.perez@hotmail.com,2024-01-20,t
+3,Ana,Martínez,555-3456,ana.martinez@yahoo.com,2024-02-01,t
+4,Carlos,López,555-4567,carlos.lopez@gmail.com,2024-02-10,t
+5,Laura,Fernández,555-5678,laura.fernandez@gmail.com,2024-03-01,t
+6,Pedro,Sánchez,555-6789,pedro.sanchez@hotmail.com,2024-03-15,t
+7,Sofía,Ramírez,555-7890,sofia.ramirez@yahoo.com,2024-04-01,t
+8,Miguel,Torres,555-8901,miguel.torres@gmail.com,2024-04-15,t
+9,Elena,Díaz,555-9012,elena.diaz@hotmail.com,2024-05-01,t
+10,Roberto,García,555-0123,roberto.garcia@gmail.com,2024-05-15,f
+11,Carlos,Prueba Captura,6181234567,captura_prueba@email.com,2026-08-20,t
+13,Mariana,Gómez,6187654321,mariana.gomez@email.com,2026-08-20,t
